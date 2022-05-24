@@ -6,7 +6,7 @@
 
 Solution 1: Through Terminal 
 
-git pull --rebase origin <main> —> It fixes the error through terminal
+git pull --rebase origin main —> It fixes the error through terminal
 
 We may get merge conflict, resolve the changes then commit them & push into remote repository.
 
