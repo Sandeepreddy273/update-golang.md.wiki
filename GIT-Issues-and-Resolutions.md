@@ -1,5 +1,3 @@
-# GIT Issues
-
 ## 1. Non fast forward error in GIT
 ### Error reason? 
 
